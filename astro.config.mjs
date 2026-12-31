@@ -9,6 +9,8 @@ export default defineConfig({
 
   vite: {
     plugins: [tailwind()],
+    // The CSP only allows fonts from files, not embedded data: URLs.
+    build: { assetsInlineLimit: 0 },
   },
 
   integrations: [react(), sitemap()],
